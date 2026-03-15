@@ -1,0 +1,5 @@
+{
+  "name": "寒假直播营课表生成器",
+  "description": "为学生生成个性化的寒假限时训练打卡表，支持根据教材版本自动规划每日学习内容。",
+  "requestFramePermissions": []
+}
